@@ -1,0 +1,70 @@
+Customer Churn Analysis Dashboard
+---------------------------------
+
+Project Overview
+----------------
+This project analyzes customer churn using the IBM Telco Customer Churn dataset. The dashboard was developed using SQL Server and Power BI to identify factors contributing to customer churn and provide business insights for improving customer retention.
+
+Tools Used
+----------
+- SQL Server Management Studio (SSMS)
+- SQL
+- Power BI Desktop
+- DAX
+
+Dataset
+-------
+IBM Telco Customer Churn Dataset
+Total Records: 7,043
+
+Project Workflow
+----------------
+1. Imported CSV data into SQL Server.
+2. Performed data validation and cleaning.
+3. Connected Power BI to SQL Server.
+4. Created DAX measures and calculated columns.
+5. Built an interactive dashboard with slicers and charts.
+6. Identified major churn patterns and business insights.
+
+Dashboard KPIs
+--------------
+Total Customers : 7,043
+Churned Customers : 1,869
+Active Customers : 5,174
+Churn Rate : 26.54%
+
+Key Business Insights
+---------------------
+1. Overall churn rate is 26.54%.
+2. Month-to-month contracts have the highest churn (42.71%).
+3. Customers using Fiber Optic internet have the highest churn (41.89%).
+4. Electronic Check payment method has the highest churn (45.29%).
+5. Customers without Tech Support are significantly more likely to churn.
+6. Nearly half of customer churn occurs within the first 12 months.
+7. Customers with lower contract commitment are at higher risk of leaving.
+
+Dashboard Features
+------------------
+- KPI Cards
+- Contract Type Analysis
+- Internet Service Analysis
+- Payment Method Analysis
+- Tenure Group Analysis
+- Monthly Charges Analysis
+- Tech Support Analysis
+- Interactive Slicers
+
+Skills Demonstrated
+-------------------
+- SQL Data Import
+- SQL Data Analysis
+- Power BI Data Modeling
+- DAX Measures
+- Calculated Columns
+- Interactive Dashboard Design
+- Business Insight Generation
+- Data Visualization
+
+Project Outcome
+---------------
+The dashboard provides a clear understanding of customer churn behavior and helps identify high-risk customer segments. The insights can support business decisions focused on improving customer retention and reducing churn.
